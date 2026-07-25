@@ -1,0 +1,38 @@
+class Login:
+    def __init__(self, username, password):
+        self.username = username
+        self.password = password
+
+    def verify_login(self):
+        if self.username == "sai kiran" and self.password == 5107:
+            print("Login successful")
+            return True
+        else:
+            print("Login failed")
+            return False
+class OTPVerification(Login):
+    def __init__(self, username, password, otp):
+        super().__init__(username, password)
+        self.otp = otp
+    def verify_otp(self):
+        if self.otp == 1234:
+            print("OTP verification successful")
+            return True
+        else:
+            print("OTP verification failed")
+            return False
+class Dashboard(OTPVerification):
+    def __init__(self, username, password, otp):
+        super().__init__(username, password, otp)
+        self.balance = 50000
+    def display_dashboard(self):
+        if self.verify_login() and self.verify_otp():
+            print("Welcome to the Dashboard")
+            print("Username:", self.username)
+            print("Balance:", self.balance)
+            print("1. Money Transfer")
+            print("2. Logout")
+user = Dashboard("sai kiran", 5107, 1234)
+user.display_dashboard()
+
+        

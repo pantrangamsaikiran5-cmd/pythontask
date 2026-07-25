@@ -1,0 +1,25 @@
+class Employee:
+    def __init__(self, emp_id, name, dept, salary):
+        self.emp_id = emp_id
+        self.name = name
+        self.dept = dept
+        self.salary = salary
+    def display(self):
+        print("Employee ID:", self.emp_id)
+        print("Name:", self.name)
+        print("Department:", self.dept)
+        print("Salary:", self.salary)
+        print("----------------------")   
+n = int(input("How many employees do you want to add? "))
+employees = []
+for i in range(n):
+    print("\nEnter details of Employee", i + 1)
+    emp_id = int(input("Enter Employee ID: "))
+    name = input("Ent5er Name: ")
+    dept = input("Enter Department: ")
+    salary = float(inp5ut("Enter Salary: "))
+    emp = Employee(emp_id, name, dept, salary)
+    employees.app5end(emp)
+print("\nEmployee Details")
+for emp in empl6oyees:
+    emp.display()
